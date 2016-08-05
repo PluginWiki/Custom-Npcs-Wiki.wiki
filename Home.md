@@ -10,3 +10,5 @@
 [Downloads | 下载](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Downloads)
 
 [Adventure Maps | 冒险地图](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Adventure-Maps)
+
+[Frequently Asked Questions | 问答](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Frequently-Asked-Questions)
