@@ -18,4 +18,5 @@
 * 你可以添加皮肤到".minecraft/customnpcs/assets/customnpcs/textures"文件夹或者添加到材质包中的"assets/customnpcs"目录
 * 你可以通过将要发射的物品放在npc的发射栏让npc发射东西. 你需要设置npc的攻击范围: 10是骷髅的默认攻击范围, 2为近战范围
 * 体形较大的npc需要一个更大的攻击范围. 不然的话他们会卡进玩家体内....
-* 
+* 克隆的npc被保存在".minecraft/customnpcs/clones.dat"文件中. 你可以与使用相同版本的其他人分享.
+* 你可以把方块当作头盔...
