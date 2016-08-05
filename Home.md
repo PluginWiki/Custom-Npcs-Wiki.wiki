@@ -6,3 +6,5 @@
 [INFO | 介绍](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/INFO)
 
 [Installation Guide | 安装教程](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Installation-Guide)
+
+[Downloads | 下载](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Downloads)
