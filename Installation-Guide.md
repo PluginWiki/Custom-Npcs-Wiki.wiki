@@ -37,3 +37,31 @@
 10. 下载本模组并将其放入"mods"文件夹(tm别把它解压了扔金钱然后问为什么用不了)
 11. 你现在已经安装了自定义NPC模组了
 12. 你使用启动器启动时确保选择了启动版本为forge
+
+## Server Installation
+## 服务器安装
+>     Download the recommended Forge Installer
+>     Create a folder where you want to install your server in (don’t use the .minecraft folder
+>     Run the forge installer
+>     Select Install server
+>     Navigate to the folder you create by pressing the … button
+>     Press OK
+>     The forge installer will now download the minecraft_server.jar and install forge to it
+>     Create a mods folder in your servers folder
+>     Download Custom NPCs and place the zip in the mods folder (Don’t unzip it)
+>     You now have installed the Custom Npcs Mod for your server
+>     Remember people joining need to have customnpcs installed.
+
+**此方法已经不适用于需要安装插件的服务端**
+
+1. 下载推荐的Forge安装器
+2. 在你想安装你的服务端的地方创建一个目录. (不要使用".minecraft"目录)
+3. 运行安装器
+4. 在下拉条中选择"Install Server"选项
+5. 按下那个逗比按钮(充满了java style的按钮?)并找到你创建的文件夹
+6. 点击确定
+7. 安装器将会下载minecraft_server.jar并往里面塞forge(说白了就是强暴官方服务端)
+8. 创建"mods"文件夹在你的服务端目录
+9. 下载自定义NPC模组并扔进"mods"文件夹(我相信腐竹们不会犯解包的错误)
+10. 你已经安装完成了!
+11. 记得玩家加入前要安装模组=A=
