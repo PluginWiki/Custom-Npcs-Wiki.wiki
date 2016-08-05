@@ -8,3 +8,5 @@
 [Installation Guide | 安装教程](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Installation-Guide)
 
 [Downloads | 下载](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Downloads)
+
+[Adventure Maps | 冒险地图](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Adventure-Maps)
