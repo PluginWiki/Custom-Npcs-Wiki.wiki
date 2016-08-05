@@ -20,3 +20,15 @@
 * 体形较大的npc需要一个更大的攻击范围. 不然的话他们会卡进玩家体内....
 * 克隆的npc被保存在".minecraft/customnpcs/clones.dat"文件中. 你可以与使用相同版本的其他人分享.
 * 你可以把方块当作头盔...
+
+## Adding sounds
+## 添加声音
+>     Put your sounds in the .minecraft/customnpcs/assets/customnpcs/sounds folder
+>     In the .minecraft/customnpcs/assets/customnpcs is a sounds.json. Open it with a text editor
+>     This sounds.json is how songs are added to resource packs like: [this](https://dl.dropboxusercontent.com/u/3096920/tutorials/forge/sounds.json)
+>     If you are still unclear how to add sounds to the sounds.json, there are plenty of videos and tutorials about it. [Like this video](https://m.youtube.com/watch?v=8jXLhhiaKWQ)
+
+1. 把你的声音文件放进".minecraft/customnpcs/assets/customnpcs/sounds"文件夹
+2. 在".minecraft/customnpcs/assets/customnpcs is a sounds.json"目录下有个"sounds.json"文件.用文本编辑器打开它.
+3. "sounds.json"文件就是[这样](https://dl.dropboxusercontent.com/u/3096920/tutorials/forge/sounds.json)添加声音进入材质包的
+4. 如果你依旧不清楚怎么样去添加一个声音进入"sounds.json"中, 这里有一系列视频和指引告诉你怎么做.[视频链接](https://m.youtube.com/watch?v=8jXLhhiaKWQ)
