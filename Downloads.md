@@ -13,4 +13,6 @@
 |1.7.10|21-feb-2016|[10.13.2.1291](http://files.minecraftforge.net/)|[Changelog](http://www.kodevelopment.nl/minecraft/customnpcs/changelog-1-7-10/)|[1](http://adfoc.us/serve/sitelinks/?id=37119&url=http://minecraft.curseforge.com/projects/custom-npcs/files/2283113/download) [2](http://adf.ly/926215/http://minecraft.curseforge.com/projects/custom-npcs/files/2283113/download)|
 |1.7.2|27-may-2014|[10.12.2.1121](http://files.minecraftforge.net/)|[Changelog](http://www.kodevelopment.nl/minecraft/customnpcs/changelog-1-7-2/)|[1](http://adfoc.us/serve/sitelinks/?id=37119&url=http://minecraft.curseforge.com/mc-mods/221826-custom-npcs/files/2206534/download) [2](http://adf.ly/926215/http://minecraft.curseforge.com/mc-mods/221826-custom-npcs/files/2206534/download)|
 
+[下载列表](http://minecraft.curseforge.com/mc-mods/221826-custom-npcs/files)
+
 老版本没必要放出了吧
