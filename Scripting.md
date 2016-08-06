@@ -49,3 +49,23 @@
   `clicked = 0;`
 `}`
 
+## Hooks
+下面的表格是从模组中用钩子拉出来的= =方便写脚本用.
+
+|功能|事件|说明|
+|:-:|:-:|:-:|
+|init|NpcEvent.InitEvent|当NPC被生成(创建或者复活)|
+|tick|NpcEvent.UpdateEvent|当更新tick时(每10tick一循环. 建议操作在10tick内完成)|
+|interact|NpcEvent.InteractEvent|当玩家与NPC互动|
+|dialog|DialogEvent.OpenEvent|当玩家打开与NPC的对话框时|
+|dialog_option|DialogEvent.OptionEvent|当玩家选择了对话选项或者关闭了对话框|
+|damaged|NpcEvent.DamagedEvent|当NPC被攻击时. 可取消|
+|died|NpcEvent.DiedEvent|当NPC被杀时|
+|meleeAttack|NpcEvent.MeleeAttackEvent|当NPC将要进行攻击|
+|rangedLaunched|NpcEvent.RangedLaunchedEvent|当NPC开火(发射东西吧)|
+|target|NpcEvent.TargetEvent|当NPC选定目标时|
+|targetLost|NpcEvent.TargetLostEvent|当NPC丢失目标时|
+|kill|NpcEvent.KilledEntityEvent|当NPC杀掉了某个实体时|
+|role|RoleEvent.*|被某些NPC角色调用|
+|collide|NpcEvent.CollideEvent|当NPC与实体发生碰撞|
+|timer|NpcEvent.TimerEvent|当计时器结束(ICustomNpc.getTimers())|
