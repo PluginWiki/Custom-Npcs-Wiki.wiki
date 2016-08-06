@@ -53,3 +53,40 @@
 > Create an npc goto global -> recipes -> general -> press add and create the recipe for it
 创建一个NPC并前往 global -> recipes -> general -> 单击add 然后创建一个合成配方
 (如果有中文应该为 全局 -> 合成 -> 一般 -> 单击添加然后创建一个合成配方)
+
+## Does this work on bukkit?
+## 我怎么在Bukkit安装它
+> There are no mods that work on bukkit currently. Mods are fundementally different from bukkit plugins. Plugins can only add commands and functionality. Bukkit plugins can NOT add guis, mobs, items, blocks. If you really want the mod on bukkit try mcpc plus, its an experimental bukkit project that works with forge mods. Its basically a bukkit alternative that works with bukkit plugins and forge mods.
+
+目前没有任何一个模组可以在Bukkit中工作. 模组从根本上就不同于Bukkit插件. 插件只能添加指令和功能(谁说的). Bukkit插件不能添加GUI(创建一个背包里面放方块, 检测拿取事件), 生物, 物品, 方块(1.9可以用材质包添加方块了吧, 没有装材质包就是紫黑格子). 如果你真的想要在Bukkit上安装这个模组, Bukkit有个试验性项目. 这是个另类: 他可以兼容Bukkit插件和forge模组
+
+## How do I make xx Item shoot?
+## 我怎么样让NPC发射某种物品?
+> To make an npc shoot, simply equip the item you want it to shoot, e.g. bullits, in the shoot slot. Than go to the stats menu and set the attack range to 10. It will now shoot your item.
+
+要让NPC发射东西, 你需要把他发射的东西放进shoot物品栏. 然后在统计菜单中设置NPC的攻击范围为10. 他就可以发射你的物品了.
+
+## When I equip weapon X or armor Y it doesnt do Z
+## 我装备武器或护甲时没有效果
+> Everything you equip is purely aesthetic, no special efffects, no working enchants.
+
+那全是白板装.
+
+## How do I add models?
+## 如何添加模型?
+> You can’t add models yourself currently. This will be a feature Ill add later.
+
+你不能自己添加模型. 这将稍后会是个新的功能.(1.9材质已经支持自定义模型了)
+
+## How do I add sounds?
+## 我怎么添加声音?
+> Short answer the same as in resource packs. Longer answer check the CustomNPCs info page. For more information about how to create a sounds.json search on youtube for: sounds.json.
+
+简单来说: 做个材质包. 详细点你需要看看[INFO](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/INFO)页面.
+
+## My mods work great on singleplayer, but not on my server / Npcs wont spawn/ Npcs are invisible.
+## 我用这模组在单人完美运行但是不能在服务器上允许/NPC无法生成/NPC不可见
+> Short awnser: The mods on your client and server need to be exactly the same. Long answer: To prevent entity id conflicts there is a function called getUniqueEntityId which gets a unique entity id for my npcs. What happens if your client has more mods with entities is that the entity ids arent synced on server and client, because the other entity took the entity id one of my npcs should have gotten. So don’t use mods that add entities on your client that the server doesnt have.
+> It can also be that if you are using things like worldguard that its preventing them from spawning.
+
+简短的回答: 安装在你客户端和服务端上的模组需要完全一样. 更详细的答案: 避免在方法"getUniqueEntityId"(获取NPC的UUID)中NPC的ID冲突.如果你的客户端有很多其他添加实体的模组并且这些实体无法在客户端与服务端之间同步就会发生这样的事情, 这是因为其他实体的UUID与你的NPC的UUID相同. 因此客户端不要使用未安装在服务端的模组.
