@@ -86,10 +86,30 @@ Lua: `function 功能名()`
 
 这玩意的正确食用方法是:
 
-在游戏里的自定义NPC工具栏处找到Scripted block 放地上就可以进行编程了
+在游戏里的自定义NPC工具栏处找到编程魔杖 右键NPC就可以进行编程了
 
 如果你有编写插件的基础你应该看着JavaDoc会很快上手的. 没有也没有关系, 可以慢慢学.
 
 Python:
-`def interact(evt):
-   evt.npc.say("Trychen要上天了")`
+```python
+def interact(evt):
+  evt.npc.say("Trychen要上天了")
+  # 当玩家右键NPC时NPC会说:"Trychen要上天了"
+```
+在这段代码中, evt为当interact方法被调用时Custom Npcs传入的参数. 类型为NpcEvent
+
+明白的人现在估计去翻JavaDocs了= =不明白的给我继续看
+
+evt.npc是evt类型中获取npc类型的方法, 然后say又是npc中的方法. 这样一来你就调用到了这个让npc讲话的方法.
+
+但是这个方法要求你扔个参数进去好让他知道他要讲什么, 所以你得扔个字符串进去. 双引号+里面的字符构成了字符串
+
+然后你就顺利地传入了参数并让NPC说出了话
+
+至于我怎么知道NpcEvent.npc的, 
+
+JavaDoc上面不是有吗!!!自己看看类中"Field Summary"下面的方法.= =
+
+NpcEvent的[Javadoc](http://www.kodevelopment.nl/customnpcs/api/noppes/npcs/api/event/NpcEvent.html)
+
+你们一定看懂了对不对 ==
