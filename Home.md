@@ -23,4 +23,6 @@
 
 [Quest Setup | 设置任务](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Quest-Setup)
 
+[Factions Setup | 设置阵营](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Factions-Setup)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
