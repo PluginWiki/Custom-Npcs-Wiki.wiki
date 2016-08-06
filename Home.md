@@ -31,4 +31,6 @@
 
 [Jobs | 职业](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Jobs)
 
+[Commands | 指令](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Commands)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
