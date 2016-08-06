@@ -113,3 +113,16 @@ JavaDoc上面不是有吗!!!自己看看类中"Field Summary"下面的方法.= =
 NpcEvent的[Javadoc](http://www.kodevelopment.nl/customnpcs/api/noppes/npcs/api/event/NpcEvent.html)
 
 你们一定看懂了对不对 ==
+
+## 自嗨-2
+新版的API更新了许多的事件, 不像旧版API只有一个蛋疼的NpcEvent了. 应该其他地方是可以用上的. 工具里不是有一个脚本魔杖吗?然后还有一个scripted block对吧. 如果我的理解没错的话, scripted block应该是接收红石信号的? 他提供了一个红石方块, 玩家接近时输出信号, 这样就可以利用他造出一些奇妙的东西. 也可以这样: 把其他操作写在update方法那里, 应该就会一直不断循环. 这只是一个思路, 我还没有实践过他的可行性, 并且最近估计也没时间去试验可行性了, 一大堆坑等着我呢.
+
+其实类似DamagedEvent也是有自己的方法的. npc方法只是NpcEvent中的公用方法.我们继续拿DamagedEvent做例子, 因为上面有钩子嘛...
+
+我们可以看到他有四个方法: (boolean) clearTarget  (float) damage   (DamageSource) mcDamageSource   (IEntityLivingBase) source 
+
+我们来看下, 括号里标的是方法的返回值类型. 就像clearTarget就是一个[true/false]的布尔值. damage是伤害, 是一个带**小数点**的数字. 可以通过某种方法修改伤害QVQ.
+
+还有那些显然不是Java官方的类型, 一般都会带有链接. 点击一下就可以飘过去了= =然后如果是正规的JavaDoc的话会给你写好解释, 参数(构造函数要用)啥的.
+
+大家在写脚本之前先捋清思路, 最好在纸上写一下, 这样可以增强你的印象, 好让你在开发过程中不要晕头了= =
