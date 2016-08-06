@@ -19,4 +19,6 @@
 
 [Items | 物品](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Items)
 
+[Dialog Setup | 设置对话](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Dialog-Setup)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
