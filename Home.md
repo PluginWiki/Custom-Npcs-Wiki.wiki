@@ -25,4 +25,6 @@
 
 [Factions Setup | 设置阵营](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Factions-Setup)
 
+[Models | 模型](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Models)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
