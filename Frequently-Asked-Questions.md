@@ -1,4 +1,4 @@
-# FQA | 大杂烩
+# FAQ | 大杂烩
 ## When will you release feature xxx?
 ## 你什么时候会更新xxx新特性(幸好不是BugJang)
 > When I think thats ready to be released. Stop asking. It will be done when its done. Every now and than Ill ask what I should work on next. Get your vote in than.
