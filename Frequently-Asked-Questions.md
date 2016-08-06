@@ -46,13 +46,13 @@
 > Create an npc goto global -> recipes -> general -> select a recipes -> press delete.
 
 创建一个NPC并前往 global -> recipes -> general -> select a recipes -> 单击delete
-(如果有中文应该为 全局 -> 合成 -> 一般 -> 选择一个合成方法 -> 单击删除)
+(如果中文应该为 全局设置 -> NPC合成表 -> 一般 -> 选择一个合成方法 -> 单击删除)
 
 ## What is the crafting recipe for x and y
 ## 如何创建一个合成x和y的合成配方
 > Create an npc goto global -> recipes -> general -> press add and create the recipe for it
 创建一个NPC并前往 global -> recipes -> general -> 单击add 然后创建一个合成配方
-(如果有中文应该为 全局 -> 合成 -> 一般 -> 单击添加然后创建一个合成配方)
+(如果有中文应该为 全局设置 -> NPC合成表 -> 一般 -> 单击添加然后创建一个合成配方)
 
 ## Does this work on bukkit?
 ## 我怎么在Bukkit安装它
