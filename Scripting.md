@@ -89,3 +89,7 @@ Lua: `function 功能名()`
 在游戏里的自定义NPC工具栏处找到Scripted block 放地上就可以进行编程了
 
 如果你有编写插件的基础你应该看着JavaDoc会很快上手的. 没有也没有关系, 可以慢慢学.
+
+Python:
+`def interact(evt):
+   evt.npc.say("Trychen要上天了")`
