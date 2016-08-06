@@ -19,3 +19,45 @@
 * 友好阵营的NPC受到攻击不会进攻. 可以交互.
 * 杀死NPC 做任务 对话 可以改变阵营点数
 * 在 全局设置 -> 玩家档案 菜单中, 你可以修改玩家的阵营点数
+
+## Change the faction
+## 改变阵营
+>     Navigate to Npc Main Menu -> Factions
+>     Select the faction you want 
+
+* 打开NPC高级设置 -> 阵营
+* 选择你想要的阵营
+
+## Default Factions
+## 默认阵营
+如下图所示
+[图片](http://img.photobucket.com/albums/v651/noppes/minecraft%20website/cnpcs/factions_zpsf4569bdc.png)
+
+## Add a new Faction
+## 添加阵营
+>     Navigate to Npc Main Menu -> Factions
+>     Click Add
+>     You can name the faction
+>     You can set a faction color. The colors are in hexadecimals use ColorPicker
+>     You can set the faction points
+>     And you can determine against which factions it will be aggressive 
+
+* 进入 NPC主菜单 -> 阵营
+* 点击添加
+* 你可以命名阵营
+* 你可以设置阵营颜色. 这个颜色可以用选色器选择
+* 你可以设置阵营点
+* 你还可以设置这个派系与其他派系的关系
+
+## Make npcs fight eachother
+## 让NPC攻击其他人
+
+>     Navigate to Npc Main Menu -> Factions
+>     Select the faction you want to attack other factions
+>     Select the faction you want the faction to attack at the bottom left.
+>     Go to advanced -> faction menu and select to attack hostile factions. 
+
+* 进入 NPC主菜单 -> 阵营
+* 选择一个要主动攻击其他阵营的阵营
+* 选择一个其他阵营你想要攻击的
+* 到 高级设置 -> 阵营 菜单 然后选择攻击敌对的阵营
