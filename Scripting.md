@@ -38,12 +38,14 @@
 如果你想实现任何其他功能的话请在论坛告诉作者
 
 这里有个梨子:
-`var clicked = 0;
-function interact(event){
-  clicked++; 
-  event.npc.say(clicked);
-}
 
-function died(event){
-  clicked = 0;
-}`
+`var clicked = 0;`
+`function interact(event){`
+  `clicked++; `
+  `event.npc.say(clicked);`
+`}`
+
+`function died(event){`
+  `clicked = 0;`
+`}`
+
