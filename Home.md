@@ -21,4 +21,6 @@
 
 [Dialog Setup | 设置对话](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Dialog-Setup)
 
+[Quest Setup | 设置任务](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Quest-Setup)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
