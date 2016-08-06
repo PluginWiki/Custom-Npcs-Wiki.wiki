@@ -1,6 +1,8 @@
 # Custom Npcs 中文Wiki
 `print "翻译者: Mcdarc"`
 
+翻译自带原文. 有需要的可以查看
+
 [源站](http://www.kodevelopment.nl/minecraft/customnpcs/installation/)
 ## 条目
 [INFO | 介绍](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/INFO)
