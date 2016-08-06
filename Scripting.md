@@ -27,5 +27,12 @@
 * Ruby: 从JRuby下载jruby.zip然后把压缩包里的"lib/jruby.jar"放进"mods"文件夹
 * Php: 从java-bridge官网下载JavaBridge和php-script.jar然后把它们丢进"mods"文件夹
 
-
 **就不能放入官方库里吗= =**
+> There are probably more scripting languages available. These are just some examples. You can usually find them by googling: java scriptengine <your language name>
+
+应该大部分的脚本语言都可用. 这只是一个简单的示例. 你可以在google上面搜到他们: java scriptengine 语言名称. 渣度你们直接来个: 语言名称的Java实现?
+
+## API
+> If there is any extra functionality you would like feel free to ask for it on the forums.
+
+如果你想实现任何其他功能的话请在论坛告诉作者
