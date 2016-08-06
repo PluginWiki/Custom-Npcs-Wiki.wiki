@@ -16,3 +16,7 @@
 [Frequently Asked Questions | 问答](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Frequently-Asked-Questions)
 
 [Todo and Plan list | 更新计划](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Todo-and-Plan-list)
+
+[Items | 物品](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Items)
+
+[**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
