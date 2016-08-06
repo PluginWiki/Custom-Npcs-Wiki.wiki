@@ -27,4 +27,6 @@
 
 [Models | 模型](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Models)
 
+[Roles | 角色](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Roles)
+
 [**Scripting | 脚本**](https://github.com/zMCdarc/Custom-Npcs-Wiki/wiki/Scripting)
