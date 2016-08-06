@@ -23,7 +23,7 @@
 
 * ECMAScript(一般叫做JavaScript): 最新版本的Java已经默认可用. 如果你安装了Jre1.8依旧不可用, 去"java/jre/lib/ext"目录复制"nashorn.jar"文件到你的"mods"文件夹
 * Python: 从Jython官网下载库文件并将其放入"mods"文件夹.
-* Lua: 从Luaj官网下载luaj.zip然后把压缩包里的"lib/luaj-jse.jar"放进"mods"文件夹.
+* Lua: 从Luaj官网下载luaj.zip然后把压缩包里的"lib/luaj-jse.jar"放进"mods"文件夹. [Lua示例](http://pastebin.com/KUVMxQcp)
 * Ruby: 从JRuby下载jruby.zip然后把压缩包里的"lib/jruby.jar"放进"mods"文件夹
 * Php: 从java-bridge官网下载JavaBridge和php-script.jar然后把它们丢进"mods"文件夹
 
@@ -69,3 +69,17 @@
 |role|RoleEvent.*|被某些NPC角色调用|
 |collide|NpcEvent.CollideEvent|当NPC与实体发生碰撞|
 |timer|NpcEvent.TimerEvent|当计时器结束(ICustomNpc.getTimers())|
+
+## 译者自嗨
+写这玩意真得有点编程基础. 如果你想在我这现学, 我告诉你没门= =
+
+JavaScript的话这样调用钩子拉出来的东西
+`function 功能名(event) {你要执行的内容}`
+
+Lua: `function 功能名()`
+
+   `主体`
+
+ `End`
+
+当然Python才是世界上最好的语言!
