@@ -5,9 +5,9 @@
 
 1.8.8开始, 脚本编写发生了变化. 因为我用钩子把它拉进了api里
 
-[老版本JavaDoc](http://www.kodevelopment.nl/customnpcs/oldapi)
+[老版本JavaDoc](http://www.kodevelopment.nl/customnpcs/api/1.10.2)
 
-[**Javadoc**](http://www.kodevelopment.nl/customnpcs/api)
+[**Javadoc（已更新地址）**](http://www.kodevelopment.nl/customnpcs/api/1.11.2/)
 
 ## Languages
 ## 编写语言
